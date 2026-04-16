@@ -16,7 +16,7 @@ model = pickle.load(open("model.pkl", "rb"))
 # =========================
 # API KEY
 # =========================
-API_KEY = "fc0877175a3644acdc4e31394d30d34f"
+API_KEY = "***************************"
 
 st.set_page_config(layout="wide")
 st.title("🌍 Real-Time Traffic Accident Severity Dashboard")
